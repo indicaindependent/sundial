@@ -1,0 +1,5 @@
+{"actual_s": 1738.1, "job": "JOB-001", "kind": "setup-and-bench", "outcome": "ok", "pred_p50_s": 14400.0, "pred_source": "SENDER relayed", "sender": "agent-b", "sender_mid_s": 10800.0, "ts": 1798386168, "units": 1.0}
+{"actual_s": 6931.0, "job": "JOB-002", "kind": "model-train", "outcome": "fail", "pred_p50_s": 23400.0, "pred_source": "SENDER relayed", "sender": "agent-b", "sender_mid_s": 23400.0, "ts": 1798386168, "units": 1.0}
+{"actual_s": 1691.2, "job": "JOB-003", "kind": "blind-test-run", "outcome": "ok", "pred_p50_s": 6300.0, "pred_source": "SENDER relayed", "sender": "agent-a", "sender_mid_s": 6300.0, "ts": 1798386168, "units": 300.0}
+{"actual_s": 1728.7, "job": "JOB-004", "kind": "blind-test-run", "outcome": "ok", "pred_p50_s": 4500.0, "pred_source": "SENDER relayed", "sender": "agent-a", "sender_mid_s": 4500.0, "ts": 1798386168, "units": 300.0}
+{"actual_s": 1913.0, "job": "JOB-005", "kind": "blind-test-run", "outcome": "ok", "pred_p50_s": 1680.0, "pred_source": "HISTORY", "sender": "agent-a", "sender_mid_s": 3150.0, "ts": 1798394722, "units": 300.0}
